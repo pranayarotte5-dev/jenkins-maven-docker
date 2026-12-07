@@ -15,6 +15,6 @@ public class DemoApplication {
 
     @GetMapping("/")
     public String home() {
-        return  "Welcome to my GitHub Flow and Jenkins CI/CD project!";
+        return  "Welcome to my GitHub Flow and Jenkins CI/CD project practising!";
     }
 }
